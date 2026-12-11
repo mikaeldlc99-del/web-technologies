@@ -150,6 +150,21 @@ main {
   color: #0f172a; /* Opcional: cambia el color del ícono */
 }
 
+
+.tarjeta {
+  position: relative; /* Actúa como límite y punto de referencia */
+
+}
+
+.etiqueta {
+  position: absolute;
+  top: 10px;   /* A 10px del borde superior de .tarjeta */
+  right: 10px; /* A 10px del borde derecho de .tarjeta */
+  background: red;
+  color: white;
+}
+
+
 /* --- DISEÑO RESPONSIVE PARA MÓVILES (Media Query) --- */
 @media (max-width: 940px) {
 
